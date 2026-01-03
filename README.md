@@ -1,0 +1,6 @@
+- Add new student records
+- Display all student records
+- Search student by roll number
+- Update student details
+- Delete student records
+- Data stored permanently using file handling
